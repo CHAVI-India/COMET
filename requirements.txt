@@ -30,14 +30,14 @@ kiwisolver==1.5.1
 kombu==5.7.0
 lazy-loader==0.6
 matplotlib==3.11.2
-narwhals==2.29.0
+narwhals==2.30.0
 networkx==3.7
 nibabel==5.5.0
 numpy==2.5.5
 opencv-python==5.1.0.95
 opencv-python-headless==5.1.0.95
 packaging==26.4
-pandas==3.1.1
+pandas==3.1.2
 pillow==13.0.0
 prompt_toolkit==3.0.53
 psycopg2-binary==2.9.13
